@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588400929991",
+    "project_id": "gen-lang-client-0580509391",
+    "storage_bucket": "gen-lang-client-0580509391.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588400929991:android:3e857b0622af30b16e62e2",
+        "android_client_info": {
+          "package_name": "com.aistudio.signalshield.xktmvr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPauninCf6ucoX1l9iZBMatSbd4iPb1Bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

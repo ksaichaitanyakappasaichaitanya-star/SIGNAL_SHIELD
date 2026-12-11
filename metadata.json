@@ -1,0 +1,6 @@
+{
+  "name": "Signal Shield",
+  "description": "SOC-style signal & network monitoring dashboard with interactive OpenStreetMap visualization and AI telemetry intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

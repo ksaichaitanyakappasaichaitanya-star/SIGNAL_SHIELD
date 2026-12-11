@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Signal Shield</string>
+    <string name="soc_subtitle">SOC TELEMETRY COMMAND</string>
+    <string name="demo_data_badge">DEMO DATA • SYNTHETIC TELEMETRY</string>
+    <string name="demo_safety_disclaimer">All station metrics, links, and interruption zones are synthetic simulation data overlaid on real OpenStreetMap geography. Not real-world or military intelligence.</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_geographic_monitoring">Geographic Monitoring</string>
+    <string name="nav_live_monitoring">Live Monitoring</string>
+    <string name="nav_signal_analytics">Signal Analytics</string>
+    <string name="nav_network_health">Network Health</string>
+    <string name="nav_ai_intelligence">AI Intelligence</string>
+    <string name="nav_communication_alerts">Communication Alerts</string>
+    <string name="nav_incidents">Incidents</string>
+    <string name="nav_data_analysis">Data Analysis</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+</resources>
